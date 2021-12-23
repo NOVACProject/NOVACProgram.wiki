@@ -9,10 +9,11 @@ The maximum possible intensity of a given spectrum is given by the combination o
 | ------------- |-------------:| -----:|-----:|
 | S2000 | 2048 | 4095 | false |
 | USB2000 | 2048 | 4095 | false |
+| USB2000+ | 2048 | 65535 | false |
 | USB4000 | 2048 | 65535 | false |
 | HR2000 | 2048 | 4095 | false |
 | HR4000 | 2048 | 16535 | false |
-| QE65000 | 2048 | 65535 | false |
+| QE65000 | 1024 | 65535 | false |
 | MAYAPRO | 2048 | 65535 | false |
 | AVASPEC | 2048 | 16383 | false |
 | FLAME | 2048 | 65536 | true |
