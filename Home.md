@@ -16,4 +16,4 @@ The maximum possible intensity of a given spectrum is given by the combination o
 | QE65000 | 1024 | 65535 | false |
 | MAYAPRO | 2048 | 65535 | false |
 | AVASPEC | 2048 | 16383 | false |
-| FLAME | 2048 | 65536 | true |
+| FLAME | 2048 | 65536 | true? |
